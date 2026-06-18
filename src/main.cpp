@@ -4,7 +4,7 @@
 LL_AUTO_STATIC_HOOK(
     FloatOption_ctor,
     memory::HookPriority::Normal,
-    "F5 23 04 A9 ?? ?? ?? ?? E8 0B 40 F9 E0 03 C0 3D A8 0A 00 F9 A0 02 80 3D ?? ?? ?? 14 E2 87 40 A9",
+    "FF C3 02 D1 EB 2B 04 6D E9 23 05 6D FD 7B 06 A9 F9 3B 00 F9 F8 5F 08 A9 F6 57 09 A9 F4 4F 0A A9 FD 83 01 91 59 D0 3B D5 F4 03 05 AA F5 03 04 AA",
     "libminecraftpe.so",
     void*,
     void* a1,

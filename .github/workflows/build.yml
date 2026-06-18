@@ -63,14 +63,14 @@ jobs:
           fi
 
           cd dist/package
-          zip -r "../${PACKAGE_NAME}.zip" .
+          zip -r "../${PACKAGE_NAME}.levipack" .
 
       - name: Upload package artifact
         uses: actions/upload-artifact@v4
         with:
           name: BetterBrightness-package-${{ github.sha }}
           path: |
-            dist/*.zip
+            dist/*.levipack
           retention-days: 1
 
   release:
@@ -88,6 +88,6 @@ jobs:
       - name: Create GitHub Release
         uses: softprops/action-gh-release@v2
         with:
-          files: dist/*.zip
+          files: dist/*.levipack
         env:
           GITHUB_TOKEN: ${{ secrets.NEXCAISE_TOKEN }}

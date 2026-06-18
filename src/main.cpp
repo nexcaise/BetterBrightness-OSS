@@ -18,6 +18,10 @@ LL_AUTO_STATIC_HOOK(
     float a9,
     float a10
 ) {
-    if (a6 == "gfx_gamma") a9 = 10.0f;
+    if (a6 == "gfx_gamma") {
+        a7 = 10.0f;
+        a8 = 1.0f;
+        a9 = 10.0f;
+    };
     return origin(a1,a2,a3,a4,a5,a6,a7,a8,a9,a10);
 }

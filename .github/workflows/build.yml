@@ -90,4 +90,4 @@ jobs:
         with:
           files: dist/*.zip
         env:
-          GITHUB_TOKEN: ${{ secrets.MODCUBE_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.NEXCAISE_TOKEN }}

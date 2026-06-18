@@ -6,6 +6,7 @@ LL_AUTO_STATIC_HOOK(
     memory::HookPriority::Normal,
     "F5 23 04 A9 ?? ?? ?? ?? E8 0B 40 F9 E0 03 C0 3D A8 0A 00 F9 A0 02 80 3D ?? ?? ?? 14 E2 87 40 A9",
     "libminecraftpe.so",
+    void*,
     void* a1,
     int a2,
     int a3,

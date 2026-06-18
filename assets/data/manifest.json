@@ -1,0 +1,9 @@
+{
+  "type": "preload-native",
+  "name": "BetterBrightness",
+  "description": "Fullbright",
+  "entry": "libBetterBrightness.so",
+  "author": "alvinqid",
+  "icon": "",
+  "version": "1.0.0"
+}
